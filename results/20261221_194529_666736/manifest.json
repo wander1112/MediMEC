@@ -1,0 +1,62 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "zmq": "27.1.0",
+  "psutil": "7.2.2",
+  "sumo": "Eclipse SUMO sumo 1.29.0",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "scenarios": {
+    "Baseline": [
+      "FCFS",
+      false,
+      "normal"
+    ],
+    "Assisted": [
+      "Priority",
+      true,
+      "normal"
+    ],
+    "FCFS load": [
+      "FCFS",
+      true,
+      "normal"
+    ],
+    "Cloud outage": [
+      "Priority",
+      true,
+      "cloud"
+    ],
+    "Hospital outage": [
+      "Priority",
+      true,
+      "hospital"
+    ]
+  },
+  "step_s": 0.5,
+  "deadline_ms": 5,
+  "cloud_delay_s": 3,
+  "cloud_outage_s": [
+    15,
+    55
+  ],
+  "hospital_restore_s": 45,
+  "burst_size": 6,
+  "burst_period_s": 5,
+  "hashes": {
+    "lab.py": "9200804a6e1b5ec21d3e61c8b4e8a5b827cc41cd13b46a73094a08938147c350",
+    "edge\\__init__.py": "a530c7540665659ce01480d0cfc83589acd5a432a82c933b3744f688273124c0",
+    "edge\\services.py": "7bbf25d75397576de04255f82fb0b7b5300a7e57c275dfad6fb8ebc15a7f607b",
+    "edge\\transport.py": "81a617a4c3c1f60fb42573f1a253ebedd5911bae92a4f3838aa0711f7f96a08a",
+    "mobility\\sumo\\lab.sumocfg": "470ef8492d2d3590a9d64ab8175976b527fffcabf7aae171e477f32336178eb8",
+    "mobility\\sumo\\lights.add.xml": "51bc9decfe187817782e644700a283913f54436fed5c3d84f87b5355c4fcaa8e",
+    "mobility\\sumo\\road.con.xml": "25774790628577280c148e15f639ce5dde26fc02be56d6a2c3ccfa935af11be7",
+    "mobility\\sumo\\road.edg.xml": "ce75d780e3a02f420f2fe8558f5ab2a117b3e6a58464e09899c2ddaa24998abb",
+    "mobility\\sumo\\road.net.xml": "483b51a0bc14ee83063910ccb51b383209f8c7aec7b9b1c49cc56b8ee12be37f",
+    "mobility\\sumo\\road.nod.xml": "32a13ba5efca057d8f55d03cdf20cbadcbd78231a4cb4241b1165bd39b284462",
+    "mobility\\sumo\\trips.rou.xml": "ce038dd3abc7d3ea6c20d1ff77038438411fa16f2716096cd250965c4f893027"
+  }
+}

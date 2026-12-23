@@ -1,0 +1,11 @@
+<routes>
+    <vType id="med" guiShape="emergency" color="1,0,0" length="5" sigma="0" speedFactor="1" maxSpeed="10"/>
+    <route id="corridor" edges="a b c"/>
+    <route id="cross1" edges="in1 out1"/>
+    <route id="cross2" edges="in2 out2"/>
+    <vehicle id="AMB001" type="med" route="corridor" depart="0" departSpeed="10"/>
+    <flow id="north1" route="cross1" begin="0" end="110" period="6"/>
+    <flow id="north2" route="cross2" begin="1" end="110" period="7"/>
+    <flow id="east" route="corridor" begin="7" end="110" period="9"/>
+</routes>
+

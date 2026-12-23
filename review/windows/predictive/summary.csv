@@ -1,0 +1,2 @@
+name,seed,trip_s,stopped_s,accepted,unique_alerts,ack_s,transfer_ms,burst_n,burst_wait_ms,missed,updates,max_cloud_queue,avg_rtt_ms,v3_predictive,v3_restarts,v3_handover_events
+Assisted,42,75.0,0,2,1,0.5,,15,0.0059,0,149,0,1.1577,True,0,1

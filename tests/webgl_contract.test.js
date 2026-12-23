@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs'),assert=require('assert'),vm=require('vm'),path=require('path');
+const root=path.join(__dirname,'../web');
+const src=fs.readFileSync(path.join(root,'webgl3d.js'),'utf8');
+const player=fs.readFileSync(path.join(root,'player.js'),'utf8');
+const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+assert(src.includes('Object.entries(cars)'),'only sampled vehicles rendered');
+assert(src.includes('frame.lights'),'signals from frame');
+assert(src.includes('frame.owner'),'owner from frame');
+assert(!/fetch\s*\(|https?:\/\/|import\s*\(/.test(src),'no external assets');
+assert(html.includes('webgl3d.js')&&html.includes('value="classic"'),'optional renderer and fallback');
+assert(player.includes('sampleTrace(run,time)')&&player.includes('webgl3d.render(f,cars,time,wide)'),'shared playback sampling');
+for(const name of ['webgl3d.js','player.js','visual.js'])new vm.Script(fs.readFileSync(path.join(root,name),'utf8'),{filename:name});
+console.log('PASS: WebGL integration/static contract (browser GPU pixels NOT tested)');

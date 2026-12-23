@@ -1,0 +1,18 @@
+<additional>
+    <tlLogic id="J1" type="static" programID="lab" offset="0">
+        <phase duration="36" state="Gr"/>
+        <phase duration="3" state="yr"/>
+        <phase duration="1" state="rr"/>
+        <phase duration="16" state="rG"/>
+        <phase duration="3" state="ry"/>
+        <phase duration="1" state="rr"/>
+    </tlLogic>
+    <tlLogic id="J2" type="static" programID="lab" offset="30">
+        <phase duration="36" state="Gr"/>
+        <phase duration="3" state="yr"/>
+        <phase duration="1" state="rr"/>
+        <phase duration="16" state="rG"/>
+        <phase duration="3" state="ry"/>
+        <phase duration="1" state="rr"/>
+    </tlLogic>
+</additional>

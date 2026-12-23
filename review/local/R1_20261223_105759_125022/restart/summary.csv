@@ -1,0 +1,2 @@
+name,seed,trip_s,stopped_s,accepted,unique_alerts,ack_s,transfer_ms,burst_n,burst_wait_ms,missed,updates,max_cloud_queue,avg_rtt_ms,v3_predictive,v3_restarts,v3_handover_events
+Hospital outage,42,75.0,0,2,1,48.5,29.1607,15,0.0168,0,149,0,2.7525,True,1,1

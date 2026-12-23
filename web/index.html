@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediMEC · Corridor lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#152f40;font:15px "Segoe UI",sans-serif}
+header{background:#112b3a;color:white}header>div,main{max-width:1510px;margin:auto;padding:0 4vw}
+header>div,.row,.tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header>div{min-height:72px}
+.brand{font-size:23px;letter-spacing:-.8px;font-weight:700;display:flex;align-items:center;gap:13px}
+.brand svg{color:#54e4bf}header a{color:#baf3e5;text-decoration:none}h1{font-size:clamp(24px,3vw,36px);letter-spacing:-1.2px;margin:0 0 5px}p{margin:0;color:#53697a;line-height:1.5}
+.top{margin:26px 0 20px}button,select{font:600 14px inherit;font-family:inherit;font-size:14px;font-weight:600;padding:10px 14px;border:1px solid #cdd8df;border-radius:8px;background:white;color:#183a4b;cursor:pointer}
+button:hover,select:hover{border-color:#007965}#play{background:#006957;color:white;min-width:90px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 304px;gap:18px;align-items:start}
+section{border:1px solid #dbe3e8;background:white;border-radius:16px;overflow:hidden;box-shadow:0 3px 10px #25425b06}
+canvas{display:block;width:100%;background:#9bb799}#scene{aspect-ratio:2.06}#strip{aspect-ratio:11;background:#fff}
+.tools{padding:14px 18px;border-top:1px solid #e0e7e9;flex-wrap:nowrap}
+input{flex:1;min-width:30px;accent-color:#007765}span, strong{font-variant-numeric:tabular-nums}
+.side{padding:18px 20px}h2{font-size:17px;margin:0 0 14px}small{font-size:12px;color:#53697a}
+.pair{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:11px 0;font-size:14px}
+hr{border:0;border-top:1px solid #e1e7ea;margin:18px 0}.flag{font-weight:600;color:#006957}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}
+.metrics>div{padding:16px 18px;border-right:1px solid #e0e7ea}.metrics>div:last-child{border:none}
+.metrics b{display:block;font-size:23px;letter-spacing:-.5px;margin-top:4px}
+#events{max-height:174px;overflow:auto;font-size:13px;line-height:1.5}#events div{margin:6px 0}#events span{color:#516a7f;display:inline-block;width:54px}
+footer{padding:0 0 20px;font-size:13px;color:#526879}.note{font-size:13px;padding:0 18px 15px}#timer{white-space:nowrap;font-size:13px}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.tools{gap:6px;padding:10px}.tools>*{font-size:12px;padding:6px}header>div{padding:14px}#play{min-width:57px}#timer{font-size:11px}.brand{font-size:18px}}
+</style></head><body>
+<header><div><div class="brand"><svg width="34" height="32" viewBox="0 0 34 32"><path d="M1 17h8l4-12 7 22 4-10h9" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>MediMEC</div><a href="measurements.svg" target="_blank">Experiment plots ↗</a></div></header>
+<main><div class="row top"><div><h1>Ambulance corridor</h1><p id="caption"></p></div>
+<div class="row"><select id="case" aria-label="Experiment"></select><select id="renderer" aria-label="Visual renderer"><option value="webgl">Procedural WebGL 3D</option><option value="perspective">Street-level perspective</option><option value="cinematic">Detailed 2.5D (v1)</option><option value="classic">Original replay</option></select><button id="view">Wide view</button></div></div>
+<div class="grid"><div><section><canvas id="scene" width="1800" height="874" aria-label="SUMO corridor replay"></canvas>
+<canvas id="strip" width="1650" height="150" aria-label="Entire route"></canvas>
+<div class="tools"><button id="play">Pause</button><button id="restart" aria-label="Restart">↺</button><input type="range" min="0" step=".05" id="seek" aria-label="Simulation time"><span id="timer"></span><select id="rate" aria-label="Replay speed"><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option></select></div>
+<p class="note">Recorded SUMO positions, interpolated between 0.5 s samples. Optional procedural WebGL geometry (not photorealism). Vehicle locations are recorded, with interpolation only between consecutive samples where the same vehicle exists.</p></section>
+<section class="metrics"><div><small>Speed</small><b id="speed"></b></div><div><small>Stopped</small><b id="wait"></b></div><div><small>Junction ETA</small><b id="eta"></b></div><div><small>Civilian cars</small><b id="cars"></b></div></section>
+<footer id="summary"></footer></div>
+<section class="side"><h2>Hospital receiver</h2><div id="ack" class="flag"></div>
+<div class="pair">ECG indicator <strong id="ecg"></strong></div><div class="pair">Attempts <strong id="attempt"></strong></div>
+<div class="pair">Unique receipts <strong id="count"></strong></div><hr>
+<h2 id="owner"></h2><div class="pair">Scheduler <strong id="policy"></strong></div><div class="pair">CPU / RAM <strong id="cpu"></strong></div>
+<div class="pair">Queue wait <strong id="queue"></strong></div><div class="pair">ZeroMQ RTT <strong id="rtt"></strong></div>
+<div class="pair">Cloud analytics <strong id="cloud"></strong></div><hr><h2>Session events</h2><div id="events"></div></section></div>
+</main><script src="data.js"></script><script src="r1.js"></script><script src="city.js"></script><script src="visual.js"></script><script src="perspective.js"></script><script src="webgl3d.js"></script><script src="player.js"></script></body></html>

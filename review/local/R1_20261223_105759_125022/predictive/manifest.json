@@ -1,0 +1,32 @@
+{
+  "lab_only": true,
+  "synthetic": true,
+  "v3_live": true,
+  "seeds": [
+    42
+  ],
+  "cases": [
+    "Assisted"
+  ],
+  "restart_tick": null,
+  "recovery_db_template": "/workspace/scratch/98e96d804a79/sandboxrun/v4_results/R1_20261223_105759_125022/predictive{zone}.db",
+  "hashes": {
+    "lab.py": "5715d1f2cacff474a0a0ec07085459871eafcff45c7516a3ca782737681405ee",
+    "v4_experiments.py": "e820ce189828c6a85dc283abcec22aa9cf086082b3145bdb32153c15a242c8cd",
+    "edge/__init__.py": "a530c7540665659ce01480d0cfc83589acd5a432a82c933b3744f688273124c0",
+    "edge/admin.py": "1a2b3a7c4edc824ec56a0e8c123ceec8364ae25b20821a81e18d49a7e68e3281",
+    "edge/health.py": "e6b907df9ae91621e3f2c0d6d8b3a38365f5726832989d79a3e3d3fa0efacc8a",
+    "edge/live_v4.py": "2dc520cc39acd9e7664c2dafe80cb8c82d0e2ebb6548514f1889b402bacfd7d1",
+    "edge/recovery.py": "8767778ddfb76987934fcadf63d2373dd7591acc01c18999d1d19a1056317cc3",
+    "edge/recovery_demo.py": "8215d8de4fc4ac2a178ade4dded2282a59823bb3889a1e9d9461b179fb84be24",
+    "edge/services.py": "887eaccbede45263aba87e2a6189a78481969820071b2aba9df4b12e959dc4ae",
+    "edge/transport.py": "a0f5a7933a073a7e514a05aaeb6f607b1989490267d884f836e758da3fa29a5f",
+    "mobility/sumo/lab.sumocfg": "470ef8492d2d3590a9d64ab8175976b527fffcabf7aae171e477f32336178eb8",
+    "mobility/sumo/lights.add.xml": "51bc9decfe187817782e644700a283913f54436fed5c3d84f87b5355c4fcaa8e",
+    "mobility/sumo/road.con.xml": "25774790628577280c148e15f639ce5dde26fc02be56d6a2c3ccfa935af11be7",
+    "mobility/sumo/road.edg.xml": "ce75d780e3a02f420f2fe8558f5ab2a117b3e6a58464e09899c2ddaa24998abb",
+    "mobility/sumo/road.net.xml": "483b51a0bc14ee83063910ccb51b383209f8c7aec7b9b1c49cc56b8ee12be37f",
+    "mobility/sumo/road.nod.xml": "32a13ba5efca057d8f55d03cdf20cbadcbd78231a4cb4241b1165bd39b284462",
+    "mobility/sumo/trips.rou.xml": "ce038dd3abc7d3ea6c20d1ff77038438411fa16f2716096cd250965c4f893027"
+  }
+}

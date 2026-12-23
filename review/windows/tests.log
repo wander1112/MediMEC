@@ -1,0 +1,40 @@
+test_bridge_auth_publish_and_stale (test_increment.Increment.test_bridge_auth_publish_and_stale) ... ok
+test_disabled_led (test_increment.Increment.test_disabled_led) ... ok
+test_led_stale_and_invalid (test_increment.Increment.test_led_stale_and_invalid) ... ok
+test_local_health (test_increment.Increment.test_local_health) ... ok
+test_remote_timeout_recovery (test_increment.Increment.test_remote_timeout_recovery) ... ok
+test_remote_worker_shutdown_auth_and_identity (test_increment.Increment.test_remote_worker_shutdown_auth_and_identity) ... ok
+test_worker_health_and_fencing (test_increment.Increment.test_worker_health_and_fencing) ... ok
+test_bounded_failure_no_promotion (test_live_v4.LiveTests.test_bounded_failure_no_promotion) ... ok
+test_checkpoint_rejects_mismatch (test_live_v4.LiveTests.test_checkpoint_rejects_mismatch) ... ok
+test_prediction_transfer_and_old_owner_rejection (test_live_v4.LiveTests.test_prediction_transfer_and_old_owner_rejection) ... ok
+test_real_node_zone_and_health (test_live_v4.LiveTests.test_real_node_zone_and_health) ... ok
+test_restart_after_handover (test_live_v4.LiveTests.test_restart_after_handover) ... ok
+test_restart_before_handover (test_live_v4.LiveTests.test_restart_before_handover) ... ok
+test_ambiguous_retirement_fails_closed (test_recovery_v3.RecoveryTests.test_ambiguous_retirement_fails_closed) ... ok
+test_bounded_source_outage_no_promotion (test_recovery_v3.RecoveryTests.test_bounded_source_outage_no_promotion) ... ok
+test_duplicate_out_of_order_and_gap (test_recovery_v3.RecoveryTests.test_duplicate_out_of_order_and_gap) ... ok
+test_idempotent_prepare_and_retire (test_recovery_v3.RecoveryTests.test_idempotent_prepare_and_retire) ... ok
+test_invalid_sequence_epoch (test_recovery_v3.RecoveryTests.test_invalid_sequence_epoch) ... ok
+test_prediction_boundaries (test_recovery_v3.RecoveryTests.test_prediction_boundaries) ... ok
+test_restart_after_retire_before_commit (test_recovery_v3.RecoveryTests.test_restart_after_retire_before_commit) ... ok
+test_restart_durable_checkpoint_and_fence (test_recovery_v3.RecoveryTests.test_restart_durable_checkpoint_and_fence) ... ok
+test_transfer_and_old_owner_fence (test_recovery_v3.RecoveryTests.test_transfer_and_old_owner_fence) ... ok
+test_transfer_with_real_node_target (test_recovery_v3.RecoveryTests.test_transfer_with_real_node_target) ... ok
+test_transient_failure_bounded_recovery (test_recovery_v3.RecoveryTests.test_transient_failure_bounded_recovery) ... ok
+test_v2_default_unchanged (test_recovery_v3.RecoveryTests.test_v2_default_unchanged) ... ok
+test_cloud (test_review.Evidence.test_cloud) ... ok
+test_hospital_fault (test_review.Evidence.test_hospital_fault) ... ok
+test_live_sumo (test_review.Evidence.test_live_sumo) ... ok
+test_paired_outcomes (test_review.Evidence.test_paired_outcomes) ... ok
+test_provenance (test_review.Evidence.test_provenance) ... ok
+test_signals_and_frames (test_review.Evidence.test_signals_and_frames) ... ok
+test_deadlines_and_fcfs (test_review.Policies.test_deadlines_and_fcfs) ... ok
+test_hospital (test_review.Policies.test_hospital) ... ok
+test_ownership_and_expiry (test_review.Policies.test_ownership_and_expiry) ... ok
+test_state_transfer (test_review.Policies.test_state_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 6.005s
+
+OK

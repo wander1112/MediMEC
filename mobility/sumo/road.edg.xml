@@ -1,0 +1,9 @@
+<edges>
+    <edge id="a" from="start" to="J1" speed="10"/>
+    <edge id="b" from="J1" to="J2" speed="10"/>
+    <edge id="c" from="J2" to="hospital" speed="10"/>
+    <edge id="in1" from="N1" to="J1" speed="10"/>
+    <edge id="out1" from="J1" to="S1" speed="10"/>
+    <edge id="in2" from="N2" to="J2" speed="10"/>
+    <edge id="out2" from="J2" to="S2" speed="10"/>
+</edges>

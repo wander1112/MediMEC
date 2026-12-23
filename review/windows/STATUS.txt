@@ -1,0 +1,16 @@
+Source C:\Users\mouli\OneDrive\Documents\Skydive\MediMEC\MediMEC_Review_v4_candidate  2026-12-22 20:39:52.446329
+WebGL script referenced False
+MediMEC_Review_1_V4_Draft.pptx slides 16
+Running default15
+default15 passed
+Running tests
+tests passed
+Running predictive
+predictive passed
+{'name': 'Assisted', 'seed': 42, 'trip_s': 75.0, 'stopped_s': 0, 'accepted': 2, 'unique_alerts': 1, 'ack_s': 0.5, 'transfer_ms': None, 'burst_n': 15, 'burst_wait_ms': 0.0059, 'missed': 0, 'updates': 149, 'max_cloud_queue': 0, 'avg_rtt_ms': 1.1577, 'v3_predictive': True, 'v3_restarts': 0, 'v3_handover_events': 1}
+Running restart
+restart passed
+{'name': 'Hospital outage', 'seed': 42, 'trip_s': 75.0, 'stopped_s': 0, 'accepted': 2, 'unique_alerts': 1, 'ack_s': 48.5, 'transfer_ms': None, 'burst_n': 15, 'burst_wait_ms': 0.0064, 'missed': 0, 'updates': 149, 'max_cloud_queue': 0, 'avg_rtt_ms': 1.0274, 'v3_predictive': True, 'v3_restarts': 1, 'v3_handover_events': 1}
+Running visual_trace
+visual_trace passed
+Browser check opens separately. Confirm the replay checks passed message.

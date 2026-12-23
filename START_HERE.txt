@@ -1,0 +1,25 @@
+Open Review.html first. Slides.html is an offline backup. Press F11 and use the arrow keys.
+
+MediMEC  /  Review 1  /  23 December 2026
+Extract the whole folder to a NEW short path, e.g. C:\MediMEC_R1. Keep Skydive V4 unchanged.
+Double-click Review.html for the speaking guide, results and diagrams. Open_Demo.bat launches the offline viewer. Choose Restart to show both faults. The 33-second captioned MP4 in review is the offline fallback. No setup is needed for playback.
+
+Live reproduction on Windows (optional before class)
+Use your Python 3.13 environment with the pinned requirements and SUMO 1.29.0 installed. Set SUMO_HOME to the installation directory containing bin\sumo.exe and tools\traci. In a fresh PowerShell window in this extracted folder:
+  $env:SUMO_HOME='C:\Program Files\SUMO'
+  Get-ChildItem Env:MEDIMEC_* | Remove-Item
+  python -B lab.py --seeds 42 43 44
+  python -B -m unittest discover -s tests -v
+  python -B r1.py
+  node tests/visual_trace.test.js
+  node tests/webgl_contract.test.js
+The environment command affects only this terminal. Use no LED or LAN endpoints for Review 1. Node.js is optional for visual tests. The first command that runs lab.py refreshes default viewer data and plots and creates a fresh manifest for this code. Run that suite BEFORE discovery because the historical manifest test compares the latest suite against current source. Do not rewrite old manifests. Run_Review1.bat repeats only the two V4 runs and opens the viewer. On success r1.py writes new results under v4_results and rebuilds web/r1.js. Reload the browser. Open web/index.html#check for the in-browser check. Historical Windows charts in review never change.
+
+Contents and verification
+Rebuilt from the saved V2 project, V3 and V4 overlays and WebGL V3. This is independent of the laptop candidate. The original 5 viewer cases are from the archived default suite. Two optional cases come from the supplied Windows report. Only their display copies omit the incorrectly timed diagnostic duplicates. Historical inputs are intact. Windows test logs cover the earlier candidate, including a separate real Node regression. This build includes Node coverage in test_live_v4.py and adds a live timing test. The number of tests can differ between builds.
+
+Changed lab.py to timestamp each diagnostic at its simulation tick, sort events, and time the successful predictive transfer from the predictor call through restore and stale-owner probe with perf_counter. The interval excludes the subsequent telemetry update. r1.py verifies the new recordings. Updated tests/test_increment.py for Windows spawn and environment retention, tests/test_live_v4.py for timing and tests/*.js for seven cases and the first sample. Integrated WebGL, adjusted the follow camera and cleared buildings at crossings. New review materials and launcher are separate. Older docs and checksums describe their original releases.
+
+Linux validation used real SUMO 1.29.0 and TraCI with Python 3.12, psutil 7.2.2, pyzmq 27.1.0. The environment rejected ZeroMQ bind. A separate verification copy used multiprocessing pipes with real worker processes. The adapter is in review/local only. Never install it over edge/transport.py. That copy completed 15 default trips, two V4 runs and 28 tests. See review/passed.log and review/local. Production files retain ZeroMQ. The new Windows build, real LAN and hardware have not been verified. Browser checks ran in headless Chromium with software WebGL. The movie uses the existing street perspective renderer. No medical or public traffic control.
+
+The review/windows directory includes local usernames and process IDs in original technical logs. Keep the project private. For presentation use the deck, charts and video.

@@ -1,0 +1,10 @@
+<nodes>
+    <node id="start" x="0" y="0"/>
+    <node id="J1" x="300" y="0" type="traffic_light"/>
+    <node id="J2" x="600" y="0" type="traffic_light"/>
+    <node id="hospital" x="750" y="0"/>
+    <node id="N1" x="300" y="150"/>
+    <node id="S1" x="300" y="-150"/>
+    <node id="N2" x="600" y="150"/>
+    <node id="S2" x="600" y="-150"/>
+</nodes>

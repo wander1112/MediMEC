@@ -1,0 +1,9 @@
+<configuration>
+    <input>
+        <net-file value="road.net.xml"/>
+        <route-files value="trips.rou.xml"/>
+        <additional-files value="lights.add.xml"/>
+    </input>
+    <time><step-length value="0.5"/><end value="240"/></time>
+    <report><no-step-log value="true"/></report>
+</configuration>

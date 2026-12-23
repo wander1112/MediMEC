@@ -1,0 +1,6 @@
+<connections>
+    <connection from="a" to="b" fromLane="0" toLane="0"/>
+    <connection from="b" to="c" fromLane="0" toLane="0"/>
+    <connection from="in1" to="out1" fromLane="0" toLane="0"/>
+    <connection from="in2" to="out2" fromLane="0" toLane="0"/>
+</connections>
